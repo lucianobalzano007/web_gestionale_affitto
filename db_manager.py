@@ -1,5 +1,6 @@
 from pymongo import MongoClient
 import pymongo
+from pymongo.collation import Collation
 from pymongo import collection
 from os import getenv
 from datetime import datetime
@@ -153,7 +154,7 @@ def cerca_ricevute(codice_id):
     db=db_init()
     collection_name=db['ricevute']
     try:
-        lista=collection_name.find({'codice_id':codice_id}).sort('_id',pymongo.ASCENDING)
+        lista=collection_name.find({'codice_id':codice_id}).sort('num_ric',pymongo.ASCENDING).collation( Collation(locale='it', numericOrdering=True))
     except Exception as e:
         return 1
     else:
