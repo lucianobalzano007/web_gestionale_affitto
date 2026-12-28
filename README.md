@@ -1,6 +1,6 @@
 <div align="center">
 
-# Compilatore Referti FITeT
+# 🏠 Web Gestionale Affitto
 
 <img src="https://raw.githubusercontent.com/lucianobalzano007/web_gestionale_affitto/refs/heads/main/static/icons.ico" width="80">
 
@@ -22,29 +22,27 @@ Applicazione web per la gestione degli affitti, sviluppata con l'obiettivo di se
 <!-- START doctoc generated TOC please keep comment here to allow auto update -->
 <!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
 
-- [Compilatore Referti FITeT](#compilatore-referti-fitet)
-  - [📋 Indice](#-indice)
-  - [📌 Descrizione](#-descrizione)
-  - [✨ Funzionalità](#-funzionalità)
-    - [Contratti di locazione](#contratti-di-locazione)
-    - [Ricevute d'affitto](#ricevute-daffitto)
-    - [Bot Telegram](#bot-telegram)
-    - [Importazione ed esportazione](#importazione-ed-esportazione)
-  - [🏠 Architettura](#-architettura)
-  - [🚀 Installazione](#-installazione)
-    - [Configurazione delle variabili d'ambiente](#configurazione-delle-variabili-dambiente)
-    - [Esecuzione di docker-compose](#esecuzione-di-docker-compose)
-  - [🛠️ Tecnologie](#️-tecnologie)
-  - [🤖 Bot Telegram](#-bot-telegram)
-    - [Configurazione](#configurazione)
-    - [Comandi disponibili](#comandi-disponibili)
-  - [📂 Struttura del progetto](#-struttura-del-progetto)
-  - [💡 Obiettivo del progetto](#-obiettivo-del-progetto)
-  - [🔧 Sviluppi futuri](#-sviluppi-futuri)
-  - [🤝 Contributi](#-contributi)
-  - [👥 Contributors](#-contributors)
-  - [👨‍💻 Autore](#-autore)
-  - [📄 Licenza](#-licenza)
+- [📌 Descrizione](#-descrizione)
+- [✨ Funzionalità](#-funzionalit%C3%A0)
+  - [Contratti di locazione](#contratti-di-locazione)
+  - [Ricevute d'affitto](#ricevute-daffitto)
+  - [Bot Telegram](#bot-telegram)
+  - [Importazione ed esportazione](#importazione-ed-esportazione)
+- [🏠 Architettura](#-architettura)
+- [🚀 Installazione](#-installazione)
+  - [Configurazione delle variabili d'ambiente](#configurazione-delle-variabili-dambiente)
+  - [Esecuzione di docker-compose](#esecuzione-di-docker-compose)
+- [🛠️ Tecnologie](#-tecnologie)
+- [🤖 Bot Telegram](#-bot-telegram)
+  - [Configurazione](#configurazione)
+  - [Comandi disponibili](#comandi-disponibili)
+- [📂 Struttura del progetto](#-struttura-del-progetto)
+- [💡 Obiettivo del progetto](#-obiettivo-del-progetto)
+- [🔧 Sviluppi futuri](#-sviluppi-futuri)
+- [🤝 Contributi](#-contributi)
+- [👥 Contributors](#-contributors)
+- [👨‍💻 Autore](#-autore)
+- [📄 Licenza](#-licenza)
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
 
